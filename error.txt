@@ -1,0 +1,4148 @@
+[ +313 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[   +3 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +3 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +54 ms] executing: C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe devices -l
+[  +88 ms] List of devices attached
+           emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:2
+[   +5 ms] C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell getprop
+[  +91 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[   +8 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +208 ms] Skipping pub get: version match.
+[  +12 ms] executing: [C:\Users\Benjamin\Documents\Proyectos\plantasapp/] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dart pub --suppress-analytics deps --json
+[ +423 ms] {
+             "root": "plantasapp",
+             "packages": [
+               {
+                 "name": "plantasapp",
+                 "version": "1.0.0+1",
+                 "kind": "root",
+                 "source": "root",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons",
+                   "flutter_test",
+                   "flutter_lints"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons"
+                 ],
+                 "devDependencies": [
+                   "flutter_test",
+                   "flutter_lints"
+                 ]
+               },
+               {
+                 "name": "flutter_lints",
+                 "version": "3.0.2",
+                 "kind": "dev",
+                 "source": "hosted",
+                 "dependencies": [
+                   "lints"
+                 ],
+                 "directDependencies": [
+                   "lints"
+                 ]
+               },
+               {
+                 "name": "lints",
+                 "version": "3.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_test",
+                 "version": "0.0.0",
+                 "kind": "dev",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "vm_service",
+                 "version": "15.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "term_glyph",
+                 "version": "1.2.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "string_scanner",
+                 "version": "1.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span"
+                 ],
+                 "directDependencies": [
+                   "source_span"
+                 ]
+               },
+               {
+                 "name": "source_span",
+                 "version": "1.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "path",
+                 "version": "1.9.1",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "collection",
+                 "version": "1.19.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "stream_channel",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async"
+                 ],
+                 "directDependencies": [
+                   "async"
+                 ]
+               },
+               {
+                 "name": "async",
+                 "version": "2.13.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "meta",
+                 "version": "1.16.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "material_color_utilities",
+                 "version": "0.11.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "leak_tracker_testing",
+                 "version": "3.0.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "matcher",
+                 "version": "0.12.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ]
+               },
+               {
+                 "name": "test_api",
+                 "version": "0.7.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "stack_trace",
+                 "version": "1.12.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "path"
+                 ]
+               },
+               {
+                 "name": "boolean_selector",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ],
+                 "directDependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ]
+               },
+               {
+                 "name": "leak_tracker",
+                 "version": "10.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "clock",
+                 "version": "1.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "characters",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "leak_tracker_flutter_testing",
+                 "version": "3.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "flutter",
+                 "version": "0.0.0",
+                 "kind": "direct",
+                 "source": "sdk",
+                 "dependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ],
+                 "directDependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ]
+               },
+               {
+                 "name": "sky_engine",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "vector_math",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "fake_async",
+                 "version": "1.3.3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "cupertino_icons",
+                 "version": "1.0.8",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http",
+                 "version": "1.4.0",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "web",
+                 "version": "1.1.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http_parser",
+                 "version": "4.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ]
+               },
+               {
+                 "name": "typed_data",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "path_provider",
+                 "version": "2.1.5",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ]
+               },
+               {
+                 "name": "path_provider_windows",
+                 "version": "2.3.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_platform_interface",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "plugin_platform_interface",
+                 "version": "2.1.8",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "platform",
+                 "version": "3.1.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "ffi",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "path_provider_linux",
+                 "version": "2.2.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ]
+               },
+               {
+                 "name": "xdg_directories",
+                 "version": "1.1.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "path"
+                 ]
+               },
+               {
+                 "name": "path_provider_foundation",
+                 "version": "2.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_android",
+                 "version": "2.2.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker",
+                 "version": "1.1.2",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ]
+               },
+               {
+                 "name": "image_picker_windows",
+                 "version": "0.2.1+1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_platform_interface",
+                 "version": "2.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "cross_file",
+                 "version": "0.3.4+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "file_selector_windows",
+                 "version": "0.9.3+4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "file_selector_platform_interface",
+                 "version": "2.6.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_macos",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_macos",
+                 "version": "0.9.4+3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_linux",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_linux",
+                 "version": "0.9.3+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_ios",
+                 "version": "0.8.12+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_for_web",
+                 "version": "3.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "mime",
+                 "version": "1.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_web_plugins",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ]
+               },
+               {
+                 "name": "image_picker_android",
+                 "version": "0.8.12+23",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "flutter_plugin_android_lifecycle",
+                 "version": "2.0.28",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "flutter"
+                 ]
+               }
+             ],
+             "sdks": [
+               {
+                 "name": "Dart",
+                 "version": "3.8.1"
+               },
+               {
+                 "name": "Flutter",
+                 "version": "3.32.4"
+               }
+             ],
+             "executables": []
+           }
+[  +36 ms] Found plugin file_selector_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[   +6 ms] Found plugin file_selector_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+3\
+[   +5 ms] Found plugin file_selector_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[   +4 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.28\
+[   +6 ms] Found plugin image_picker at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.1.2\
+[   +2 ms] Found plugin image_picker_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.12+23\
+[   +2 ms] Found plugin image_picker_for_web at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.0.6\
+[   +2 ms] Found plugin image_picker_ios at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.12+2\
+[   +2 ms] Found plugin image_picker_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.1+2\
+[   +2 ms] Found plugin image_picker_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.1+2\
+[   +3 ms] Found plugin image_picker_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.1+1\
+[  +17 ms] Found plugin path_provider at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +2 ms] Found plugin path_provider_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.17\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.1\
+[   +2 ms] Found plugin path_provider_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms] Found plugin path_provider_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +46 ms] executing: [C:\Users\Benjamin\Documents\Proyectos\plantasapp/] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dart pub --suppress-analytics deps --json
+[ +350 ms] {
+             "root": "plantasapp",
+             "packages": [
+               {
+                 "name": "plantasapp",
+                 "version": "1.0.0+1",
+                 "kind": "root",
+                 "source": "root",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons",
+                   "flutter_test",
+                   "flutter_lints"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons"
+                 ],
+                 "devDependencies": [
+                   "flutter_test",
+                   "flutter_lints"
+                 ]
+               },
+               {
+                 "name": "flutter_lints",
+                 "version": "3.0.2",
+                 "kind": "dev",
+                 "source": "hosted",
+                 "dependencies": [
+                   "lints"
+                 ],
+                 "directDependencies": [
+                   "lints"
+                 ]
+               },
+               {
+                 "name": "lints",
+                 "version": "3.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_test",
+                 "version": "0.0.0",
+                 "kind": "dev",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "vm_service",
+                 "version": "15.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "term_glyph",
+                 "version": "1.2.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "string_scanner",
+                 "version": "1.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span"
+                 ],
+                 "directDependencies": [
+                   "source_span"
+                 ]
+               },
+               {
+                 "name": "source_span",
+                 "version": "1.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "path",
+                 "version": "1.9.1",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "collection",
+                 "version": "1.19.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "stream_channel",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async"
+                 ],
+                 "directDependencies": [
+                   "async"
+                 ]
+               },
+               {
+                 "name": "async",
+                 "version": "2.13.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "meta",
+                 "version": "1.16.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "material_color_utilities",
+                 "version": "0.11.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "leak_tracker_testing",
+                 "version": "3.0.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "matcher",
+                 "version": "0.12.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ]
+               },
+               {
+                 "name": "test_api",
+                 "version": "0.7.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "stack_trace",
+                 "version": "1.12.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "path"
+                 ]
+               },
+               {
+                 "name": "boolean_selector",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ],
+                 "directDependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ]
+               },
+               {
+                 "name": "leak_tracker",
+                 "version": "10.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "clock",
+                 "version": "1.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "characters",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "leak_tracker_flutter_testing",
+                 "version": "3.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "flutter",
+                 "version": "0.0.0",
+                 "kind": "direct",
+                 "source": "sdk",
+                 "dependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ],
+                 "directDependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ]
+               },
+               {
+                 "name": "sky_engine",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "vector_math",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "fake_async",
+                 "version": "1.3.3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "cupertino_icons",
+                 "version": "1.0.8",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http",
+                 "version": "1.4.0",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "web",
+                 "version": "1.1.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http_parser",
+                 "version": "4.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ]
+               },
+               {
+                 "name": "typed_data",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "path_provider",
+                 "version": "2.1.5",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ]
+               },
+               {
+                 "name": "path_provider_windows",
+                 "version": "2.3.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_platform_interface",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "plugin_platform_interface",
+                 "version": "2.1.8",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "platform",
+                 "version": "3.1.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "ffi",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "path_provider_linux",
+                 "version": "2.2.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ]
+               },
+               {
+                 "name": "xdg_directories",
+                 "version": "1.1.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "path"
+                 ]
+               },
+               {
+                 "name": "path_provider_foundation",
+                 "version": "2.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_android",
+                 "version": "2.2.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker",
+                 "version": "1.1.2",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ]
+               },
+               {
+                 "name": "image_picker_windows",
+                 "version": "0.2.1+1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_platform_interface",
+                 "version": "2.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "cross_file",
+                 "version": "0.3.4+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "file_selector_windows",
+                 "version": "0.9.3+4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "file_selector_platform_interface",
+                 "version": "2.6.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_macos",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_macos",
+                 "version": "0.9.4+3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_linux",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_linux",
+                 "version": "0.9.3+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_ios",
+                 "version": "0.8.12+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_for_web",
+                 "version": "3.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "mime",
+                 "version": "1.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_web_plugins",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ]
+               },
+               {
+                 "name": "image_picker_android",
+                 "version": "0.8.12+23",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "flutter_plugin_android_lifecycle",
+                 "version": "2.0.28",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "flutter"
+                 ]
+               }
+             ],
+             "sdks": [
+               {
+                 "name": "Dart",
+                 "version": "3.8.1"
+               },
+               {
+                 "name": "Flutter",
+                 "version": "3.32.4"
+               }
+             ],
+             "executables": []
+           }
+[  +14 ms] Found plugin file_selector_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[   +1 ms] Found plugin file_selector_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+3\
+[   +2 ms] Found plugin file_selector_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[   +2 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.28\
+[   +2 ms] Found plugin image_picker at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.1.2\
+[   +2 ms] Found plugin image_picker_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.12+23\
+[   +1 ms] Found plugin image_picker_for_web at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.0.6\
+[   +1 ms] Found plugin image_picker_ios at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.12+2\
+[   +1 ms] Found plugin image_picker_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.1+2\
+[   +1 ms] Found plugin image_picker_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.1+2\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.1+1\
+[  +10 ms] Found plugin path_provider at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.17\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +29 ms] executing: [C:\Users\Benjamin\Documents\Proyectos\plantasapp/] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dart pub --suppress-analytics deps --json
+[ +342 ms] {
+             "root": "plantasapp",
+             "packages": [
+               {
+                 "name": "plantasapp",
+                 "version": "1.0.0+1",
+                 "kind": "root",
+                 "source": "root",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons",
+                   "flutter_test",
+                   "flutter_lints"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons"
+                 ],
+                 "devDependencies": [
+                   "flutter_test",
+                   "flutter_lints"
+                 ]
+               },
+               {
+                 "name": "flutter_lints",
+                 "version": "3.0.2",
+                 "kind": "dev",
+                 "source": "hosted",
+                 "dependencies": [
+                   "lints"
+                 ],
+                 "directDependencies": [
+                   "lints"
+                 ]
+               },
+               {
+                 "name": "lints",
+                 "version": "3.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_test",
+                 "version": "0.0.0",
+                 "kind": "dev",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "vm_service",
+                 "version": "15.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "term_glyph",
+                 "version": "1.2.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "string_scanner",
+                 "version": "1.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span"
+                 ],
+                 "directDependencies": [
+                   "source_span"
+                 ]
+               },
+               {
+                 "name": "source_span",
+                 "version": "1.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "path",
+                 "version": "1.9.1",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "collection",
+                 "version": "1.19.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "stream_channel",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async"
+                 ],
+                 "directDependencies": [
+                   "async"
+                 ]
+               },
+               {
+                 "name": "async",
+                 "version": "2.13.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "meta",
+                 "version": "1.16.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "material_color_utilities",
+                 "version": "0.11.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "leak_tracker_testing",
+                 "version": "3.0.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "matcher",
+                 "version": "0.12.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ]
+               },
+               {
+                 "name": "test_api",
+                 "version": "0.7.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "stack_trace",
+                 "version": "1.12.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "path"
+                 ]
+               },
+               {
+                 "name": "boolean_selector",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ],
+                 "directDependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ]
+               },
+               {
+                 "name": "leak_tracker",
+                 "version": "10.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "clock",
+                 "version": "1.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "characters",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "leak_tracker_flutter_testing",
+                 "version": "3.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "flutter",
+                 "version": "0.0.0",
+                 "kind": "direct",
+                 "source": "sdk",
+                 "dependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ],
+                 "directDependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ]
+               },
+               {
+                 "name": "sky_engine",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "vector_math",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "fake_async",
+                 "version": "1.3.3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "cupertino_icons",
+                 "version": "1.0.8",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http",
+                 "version": "1.4.0",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "web",
+                 "version": "1.1.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http_parser",
+                 "version": "4.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ]
+               },
+               {
+                 "name": "typed_data",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "path_provider",
+                 "version": "2.1.5",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ]
+               },
+               {
+                 "name": "path_provider_windows",
+                 "version": "2.3.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_platform_interface",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "plugin_platform_interface",
+                 "version": "2.1.8",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "platform",
+                 "version": "3.1.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "ffi",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "path_provider_linux",
+                 "version": "2.2.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ]
+               },
+               {
+                 "name": "xdg_directories",
+                 "version": "1.1.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "path"
+                 ]
+               },
+               {
+                 "name": "path_provider_foundation",
+                 "version": "2.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_android",
+                 "version": "2.2.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker",
+                 "version": "1.1.2",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ]
+               },
+               {
+                 "name": "image_picker_windows",
+                 "version": "0.2.1+1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_platform_interface",
+                 "version": "2.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "cross_file",
+                 "version": "0.3.4+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "file_selector_windows",
+                 "version": "0.9.3+4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "file_selector_platform_interface",
+                 "version": "2.6.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_macos",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_macos",
+                 "version": "0.9.4+3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_linux",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_linux",
+                 "version": "0.9.3+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_ios",
+                 "version": "0.8.12+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_for_web",
+                 "version": "3.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "mime",
+                 "version": "1.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_web_plugins",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ]
+               },
+               {
+                 "name": "image_picker_android",
+                 "version": "0.8.12+23",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "flutter_plugin_android_lifecycle",
+                 "version": "2.0.28",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "flutter"
+                 ]
+               }
+             ],
+             "sdks": [
+               {
+                 "name": "Dart",
+                 "version": "3.8.1"
+               },
+               {
+                 "name": "Flutter",
+                 "version": "3.32.4"
+               }
+             ],
+             "executables": []
+           }
+[   +9 ms] Found plugin file_selector_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[   +1 ms] Found plugin file_selector_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+3\
+[   +1 ms] Found plugin file_selector_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.28\
+[   +3 ms] Found plugin image_picker at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.1.2\
+[   +1 ms] Found plugin image_picker_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.12+23\
+[   +1 ms] Found plugin image_picker_for_web at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.0.6\
+[        ] Found plugin image_picker_ios at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.12+2\
+[   +1 ms] Found plugin image_picker_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.1+2\
+[   +1 ms] Found plugin image_picker_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.1+2\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.1+1\
+[   +8 ms] Found plugin path_provider at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.17\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin path_provider_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +18 ms] Generating C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[  +30 ms] ro.hardware = ranchu
+[  +72 ms] Initializing file store
+[  +14 ms] Skipping target: gen_localizations
+[   +6 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\package_config_subset,C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\flutter_build\dart_plugin_registrant.dart}
+[   +8 ms] executing: [C:\Users\Benjamin\Documents\Proyectos\plantasapp/] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dart pub --suppress-analytics deps --json
+[ +463 ms] {
+             "root": "plantasapp",
+             "packages": [
+               {
+                 "name": "plantasapp",
+                 "version": "1.0.0+1",
+                 "kind": "root",
+                 "source": "root",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons",
+                   "flutter_test",
+                   "flutter_lints"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker",
+                   "path_provider",
+                   "path",
+                   "http",
+                   "cupertino_icons"
+                 ],
+                 "devDependencies": [
+                   "flutter_test",
+                   "flutter_lints"
+                 ]
+               },
+               {
+                 "name": "flutter_lints",
+                 "version": "3.0.2",
+                 "kind": "dev",
+                 "source": "hosted",
+                 "dependencies": [
+                   "lints"
+                 ],
+                 "directDependencies": [
+                   "lints"
+                 ]
+               },
+               {
+                 "name": "lints",
+                 "version": "3.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_test",
+                 "version": "0.0.0",
+                 "kind": "dev",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "test_api",
+                   "matcher",
+                   "path",
+                   "fake_async",
+                   "clock",
+                   "stack_trace",
+                   "vector_math",
+                   "leak_tracker_flutter_testing",
+                   "async",
+                   "boolean_selector",
+                   "characters",
+                   "collection",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "material_color_utilities",
+                   "meta",
+                   "source_span",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "vm_service",
+                 "version": "15.0.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "term_glyph",
+                 "version": "1.2.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "string_scanner",
+                 "version": "1.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span"
+                 ],
+                 "directDependencies": [
+                   "source_span"
+                 ]
+               },
+               {
+                 "name": "source_span",
+                 "version": "1.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "path",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "path",
+                 "version": "1.9.1",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "collection",
+                 "version": "1.19.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "stream_channel",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async"
+                 ],
+                 "directDependencies": [
+                   "async"
+                 ]
+               },
+               {
+                 "name": "async",
+                 "version": "2.13.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "meta",
+                 "version": "1.16.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "material_color_utilities",
+                 "version": "0.11.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "leak_tracker_testing",
+                 "version": "3.0.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "leak_tracker",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "matcher",
+                 "version": "0.12.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "meta",
+                   "stack_trace",
+                   "term_glyph",
+                   "test_api"
+                 ]
+               },
+               {
+                 "name": "test_api",
+                 "version": "0.7.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "boolean_selector",
+                   "collection",
+                   "meta",
+                   "source_span",
+                   "stack_trace",
+                   "stream_channel",
+                   "string_scanner",
+                   "term_glyph"
+                 ]
+               },
+               {
+                 "name": "stack_trace",
+                 "version": "1.12.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "path"
+                 ]
+               },
+               {
+                 "name": "boolean_selector",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ],
+                 "directDependencies": [
+                   "source_span",
+                   "string_scanner"
+                 ]
+               },
+               {
+                 "name": "leak_tracker",
+                 "version": "10.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection",
+                   "meta",
+                   "path",
+                   "vm_service"
+                 ]
+               },
+               {
+                 "name": "clock",
+                 "version": "1.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "characters",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "leak_tracker_flutter_testing",
+                 "version": "3.0.9",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "leak_tracker",
+                   "leak_tracker_testing",
+                   "matcher",
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "flutter",
+                 "version": "0.0.0",
+                 "kind": "direct",
+                 "source": "sdk",
+                 "dependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ],
+                 "directDependencies": [
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math",
+                   "sky_engine"
+                 ]
+               },
+               {
+                 "name": "sky_engine",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "vector_math",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "fake_async",
+                 "version": "1.3.3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "clock",
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "clock",
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "cupertino_icons",
+                 "version": "1.0.8",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http",
+                 "version": "1.4.0",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "async",
+                   "http_parser",
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "web",
+                 "version": "1.1.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "http_parser",
+                 "version": "4.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ],
+                 "directDependencies": [
+                   "collection",
+                   "source_span",
+                   "string_scanner",
+                   "typed_data"
+                 ]
+               },
+               {
+                 "name": "typed_data",
+                 "version": "1.4.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "collection"
+                 ],
+                 "directDependencies": [
+                   "collection"
+                 ]
+               },
+               {
+                 "name": "path_provider",
+                 "version": "2.1.5",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_android",
+                   "path_provider_foundation",
+                   "path_provider_linux",
+                   "path_provider_platform_interface",
+                   "path_provider_windows"
+                 ]
+               },
+               {
+                 "name": "path_provider_windows",
+                 "version": "2.3.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_platform_interface",
+                 "version": "2.1.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "platform",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "plugin_platform_interface",
+                 "version": "2.1.8",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta"
+                 ],
+                 "directDependencies": [
+                   "meta"
+                 ]
+               },
+               {
+                 "name": "platform",
+                 "version": "3.1.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "ffi",
+                 "version": "2.1.4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "path_provider_linux",
+                 "version": "2.2.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ],
+                 "directDependencies": [
+                   "ffi",
+                   "flutter",
+                   "path",
+                   "path_provider_platform_interface",
+                   "xdg_directories"
+                 ]
+               },
+               {
+                 "name": "xdg_directories",
+                 "version": "1.1.0",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "path"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "path"
+                 ]
+               },
+               {
+                 "name": "path_provider_foundation",
+                 "version": "2.4.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "path_provider_android",
+                 "version": "2.2.17",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "path_provider_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker",
+                 "version": "1.1.2",
+                 "kind": "direct",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_android",
+                   "image_picker_for_web",
+                   "image_picker_ios",
+                   "image_picker_linux",
+                   "image_picker_macos",
+                   "image_picker_platform_interface",
+                   "image_picker_windows"
+                 ]
+               },
+               {
+                 "name": "image_picker_windows",
+                 "version": "0.2.1+1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_platform_interface",
+                   "file_selector_windows",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_platform_interface",
+                 "version": "2.10.1",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "cross_file",
+                 "version": "0.3.4+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "meta",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "meta",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "file_selector_windows",
+                 "version": "0.9.3+4",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "file_selector_platform_interface",
+                 "version": "2.6.2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "flutter",
+                   "http",
+                   "plugin_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_macos",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_macos",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_macos",
+                 "version": "0.9.4+3",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_linux",
+                 "version": "0.2.1+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "file_selector_linux",
+                   "file_selector_platform_interface",
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "file_selector_linux",
+                 "version": "0.9.3+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "cross_file",
+                   "file_selector_platform_interface",
+                   "flutter"
+                 ]
+               },
+               {
+                 "name": "image_picker_ios",
+                 "version": "0.8.12+2",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "image_picker_for_web",
+                 "version": "3.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_web_plugins",
+                   "image_picker_platform_interface",
+                   "mime",
+                   "web"
+                 ]
+               },
+               {
+                 "name": "mime",
+                 "version": "1.0.6",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [],
+                 "directDependencies": []
+               },
+               {
+                 "name": "flutter_web_plugins",
+                 "version": "0.0.0",
+                 "kind": "transitive",
+                 "source": "sdk",
+                 "dependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "characters",
+                   "collection",
+                   "material_color_utilities",
+                   "meta",
+                   "vector_math"
+                 ]
+               },
+               {
+                 "name": "image_picker_android",
+                 "version": "0.8.12+23",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ],
+                 "directDependencies": [
+                   "flutter",
+                   "flutter_plugin_android_lifecycle",
+                   "image_picker_platform_interface"
+                 ]
+               },
+               {
+                 "name": "flutter_plugin_android_lifecycle",
+                 "version": "2.0.28",
+                 "kind": "transitive",
+                 "source": "hosted",
+                 "dependencies": [
+                   "flutter"
+                 ],
+                 "directDependencies": [
+                   "flutter"
+                 ]
+               }
+             ],
+             "sdks": [
+               {
+                 "name": "Dart",
+                 "version": "3.8.1"
+               },
+               {
+                 "name": "Flutter",
+                 "version": "3.32.4"
+               }
+             ],
+             "executables": []
+           }
+[  +16 ms] Found plugin file_selector_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_linux-0.9.3+2\
+[   +1 ms] Found plugin file_selector_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_macos-0.9.4+3\
+[   +3 ms] Found plugin file_selector_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_windows-0.9.3+4\
+[   +3 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.28\
+[   +3 ms] Found plugin image_picker at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker-1.1.2\
+[   +1 ms] Found plugin image_picker_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.12+23\
+[   +1 ms] Found plugin image_picker_for_web at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_for_web-3.0.6\
+[   +1 ms] Found plugin image_picker_ios at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_ios-0.8.12+2\
+[   +1 ms] Found plugin image_picker_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_linux-0.2.1+2\
+[   +2 ms] Found plugin image_picker_macos at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_macos-0.2.1+2\
+[   +2 ms] Found plugin image_picker_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_windows-0.2.1+1\
+[  +10 ms] Found plugin path_provider at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_android at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.17\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin path_provider_windows at C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[  +23 ms] gen_dart_plugin_registrant: Complete
+[   +2 ms] Skipping target: _composite
+[   +2 ms] complete
+[   +4 ms] Launching lib\main.dart on sdk gphone64 x86 64 in debug mode...
+[   +3 ms] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\Users\Benjamin\dev\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --incremental --target=flutter --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.32.4 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=6fba2447e9 -DFLUTTER_ENGINE_REVISION=8cd19e509d -DFLUTTER_DART_VERSION=3.8.1 --output-dill C:\Users\Benjamin\AppData\Local\Temp\flutter_tools.c851f68f\flutter_tool.a326ecf6\app.dill --packages C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-scheme org-dartlang-root --initialize-from-dill build\b908bd3e048116115fd6fc7c9ea42fdd.cache.dill.track.dill --source file:///C:/Users/Benjamin/Documents/Proyectos/plantasapp/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/Benjamin/Documents/Proyectos/plantasapp/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error --enable-experiment=alternative-invalidation-strategy
+[   +7 ms] executing: C:\Users\Benjamin\AppData\Local\Android\Sdk\build-tools\35.0.1\aapt dump xmltree C:\Users\Benjamin\Documents\Proyectos\plantasapp\build\app\outputs\flutter-apk\app-debug.apk AndroidManifest.xml
+[  +29 ms] Exit code 0 from: C:\Users\Benjamin\AppData\Local\Android\Sdk\build-tools\35.0.1\aapt dump xmltree C:\Users\Benjamin\Documents\Proyectos\plantasapp\build\app\outputs\flutter-apk\app-debug.apk AndroidManifest.xml
+[        ] N: android=http://schemas.android.com/apk/res/android
+             E: manifest (line=2)
+               A: android:versionCode(0x0101021b)=(type 0x10)0x1
+               A: android:versionName(0x0101021c)="1.0.0" (Raw: "1.0.0")
+               A: android:compileSdkVersion(0x01010572)=(type 0x10)0x23
+               A: android:compileSdkVersionCodename(0x01010573)="15" (Raw: "15")
+               A: package="com.example.plantasapp" (Raw: "com.example.plantasapp")
+               A: platformBuildVersionCode=(type 0x10)0x23
+               A: platformBuildVersionName=(type 0x10)0xf
+               E: uses-sdk (line=7)
+                 A: android:minSdkVersion(0x0101020c)=(type 0x10)0x15
+                 A: android:targetSdkVersion(0x01010270)=(type 0x10)0x23
+               E: uses-permission (line=15)
+                 A: android:name(0x01010003)="android.permission.INTERNET" (Raw: "android.permission.INTERNET")
+               E: uses-permission (line=16)
+                 A: android:name(0x01010003)="android.permission.CAMERA" (Raw: "android.permission.CAMERA")
+               E: uses-permission (line=17)
+                 A: android:name(0x01010003)="android.permission.READ_EXTERNAL_STORAGE" (Raw: "android.permission.READ_EXTERNAL_STORAGE")
+               E: uses-permission (line=18)
+                 A: android:name(0x01010003)="android.permission.WRITE_EXTERNAL_STORAGE" (Raw: "android.permission.WRITE_EXTERNAL_STORAGE")
+               E: queries (line=26)
+                 E: intent (line=27)
+                   E: action (line=28)
+                     A: android:name(0x01010003)="android.intent.action.PROCESS_TEXT" (Raw: "android.intent.action.PROCESS_TEXT")
+                   E: data (line=30)
+                     A: android:mimeType(0x01010026)="text/plain" (Raw: "text/plain")
+               E: permission (line=34)
+                 A: android:name(0x01010003)="com.example.plantasapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.example.plantasapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+                 A: android:protectionLevel(0x01010009)=(type 0x11)0x2
+               E: uses-permission (line=38)
+                 A: android:name(0x01010003)="com.example.plantasapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.example.plantasapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+               E: application (line=40)
+                 A: android:label(0x01010001)="plantasapp" (Raw: "plantasapp")
+                 A: android:icon(0x01010002)=@0x7f0a0000
+                 A: android:name(0x01010003)="android.app.Application" (Raw: "android.app.Application")
+                 A: android:debuggable(0x0101000f)=(type 0x12)0xffffffff
+                 A: android:extractNativeLibs(0x010104ea)=(type 0x12)0xffffffff
+                 A: android:appComponentFactory(0x0101057a)="androidx.core.app.CoreComponentFactory" (Raw: "androidx.core.app.CoreComponentFactory")
+                 E: activity (line=47)
+                   A: android:theme(0x01010000)=@0x7f0c0000
+                   A: android:name(0x01010003)="com.example.plantasapp.MainActivity" (Raw: "com.example.plantasapp.MainActivity")
+                   A: android:exported(0x01010010)=(type 0x12)0xffffffff
+                   A: android:taskAffinity(0x01010012)="" (Raw: "")
+                   A: android:launchMode(0x0101001d)=(type 0x10)0x1
+                   A: android:configChanges(0x0101001f)=(type 0x11)0x40003fb4
+                   A: android:windowSoftInputMode(0x0101022b)=(type 0x11)0x10
+                   A: android:hardwareAccelerated(0x010102d3)=(type 0x12)0xffffffff
+                   E: meta-data (line=63)
+                     A: android:name(0x01010003)="io.flutter.embedding.android.NormalTheme" (Raw: "io.flutter.embedding.android.NormalTheme")
+                     A: android:resource(0x01010025)=@0x7f0c0001
+                   E: intent-filter (line=67)
+                     E: action (line=68)
+                       A: android:name(0x01010003)="android.intent.action.MAIN" (Raw: "android.intent.action.MAIN")
+                     E: category (line=70)
+                       A: android:name(0x01010003)="android.intent.category.LAUNCHER" (Raw: "android.intent.category.LAUNCHER")
+                 E: meta-data (line=77)
+                   A: android:name(0x01010003)="flutterEmbedding" (Raw: "flutterEmbedding")
+                   A: android:value(0x01010024)=(type 0x10)0x2
+                 E: provider (line=81)
+                   A: android:name(0x01010003)="io.flutter.plugins.imagepicker.ImagePickerFileProvider" (Raw: "io.flutter.plugins.imagepicker.ImagePickerFileProvider")
+                   A: android:exported(0x01010010)=(type 0x12)0x0
+                   A: android:authorities(0x01010018)="com.example.plantasapp.flutter.image_provider" (Raw: "com.example.plantasapp.flutter.image_provider")
+                   A: android:grantUriPermissions(0x0101001b)=(type 0x12)0xffffffff
+                   E: meta-data (line=86)
+                     A: android:name(0x01010003)="android.support.FILE_PROVIDER_PATHS" (Raw: "android.support.FILE_PROVIDER_PATHS")
+                     A: android:resource(0x01010025)=@0x7f0e0000
+                 E: service (line=90)
+                   A: android:name(0x01010003)="com.google.android.gms.metadata.ModuleDependencies" (Raw: "com.google.android.gms.metadata.ModuleDependencies")
+                   A: android:enabled(0x0101000e)=(type 0x12)0x0
+                   A: android:exported(0x01010010)=(type 0x12)0x0
+                   E: intent-filter (line=94)
+                     E: action (line=95)
+                       A: android:name(0x01010003)="com.google.android.gms.metadata.MODULE_DEPENDENCIES" (Raw: "com.google.android.gms.metadata.MODULE_DEPENDENCIES")
+                   E: meta-data (line=98)
+                     A: android:name(0x01010003)="photopicker_activity:0:required" (Raw: "photopicker_activity:0:required")
+                     A: android:value(0x01010024)="" (Raw: "")
+                 E: uses-library (line=103)
+                   A: android:name(0x01010003)="androidx.window.extensions" (Raw: "androidx.window.extensions")
+                   A: android:required(0x0101028e)=(type 0x12)0x0
+                 E: uses-library (line=106)
+                   A: android:name(0x01010003)="androidx.window.sidecar" (Raw: "androidx.window.sidecar")
+                   A: android:required(0x0101028e)=(type 0x12)0x0
+                 E: provider (line=110)
+                   A: android:name(0x01010003)="androidx.startup.InitializationProvider" (Raw: "androidx.startup.InitializationProvider")
+                   A: android:exported(0x01010010)=(type 0x12)0x0
+                   A: android:authorities(0x01010018)="com.example.plantasapp.androidx-startup" (Raw: "com.example.plantasapp.androidx-startup")
+                   E: meta-data (line=114)
+                     A: android:name(0x01010003)="androidx.lifecycle.ProcessLifecycleInitializer" (Raw: "androidx.lifecycle.ProcessLifecycleInitializer")
+                     A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+                   E: meta-data (line=117)
+                     A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallerInitializer" (Raw: "androidx.profileinstaller.ProfileInstallerInitializer")
+                     A: android:value(0x01010024)="androidx.startup" (Raw: "androidx.startup")
+                 E: receiver (line=122)
+                   A: android:name(0x01010003)="androidx.profileinstaller.ProfileInstallReceiver" (Raw: "androidx.profileinstaller.ProfileInstallReceiver")
+                   A: android:permission(0x01010006)="android.permission.DUMP" (Raw: "android.permission.DUMP")
+                   A: android:enabled(0x0101000e)=(type 0x12)0xffffffff
+                   A: android:exported(0x01010010)=(type 0x12)0xffffffff
+                   A: android:directBootAware(0x01010505)=(type 0x12)0x0
+                   E: intent-filter (line=128)
+                     E: action (line=129)
+                       A: android:name(0x01010003)="androidx.profileinstaller.action.INSTALL_PROFILE" (Raw: "androidx.profileinstaller.action.INSTALL_PROFILE")
+                   E: intent-filter (line=131)
+                     E: action (line=132)
+                       A: android:name(0x01010003)="androidx.profileinstaller.action.SKIP_FILE" (Raw: "androidx.profileinstaller.action.SKIP_FILE")
+                   E: intent-filter (line=134)
+                     E: action (line=135)
+                       A: android:name(0x01010003)="androidx.profileinstaller.action.SAVE_PROFILE" (Raw: "androidx.profileinstaller.action.SAVE_PROFILE")
+                   E: intent-filter (line=137)
+                     E: action (line=138)
+                       A: android:name(0x01010003)="androidx.profileinstaller.action.BENCHMARK_OPERATION" (Raw: "androidx.profileinstaller.action.BENCHMARK_OPERATION")
+[   +5 ms] executing: C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell -x logcat -v time -t 1
+[   +8 ms] <- compile package:plantasapp/main.dart
+[ +102 ms] --------- beginning of main
+           06-15 21:04:12.680 D/SatelliteController( 1061): iisInCarrierRoamingNbIotNtn: satellite is disabled
+[   +8 ms] executing: C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe version
+[  +37 ms] Android Debug Bridge version 1.0.41
+           Version 35.0.2-12147458
+           Installed as C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe
+           Running on Windows 10.0.26100
+[   +1 ms] executing: C:\Users\Benjamin\AppData\Local\Android\Sdk\platform-tools\adb.exe start-server
+[  +42 ms] Building APK
+[   +8 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +133 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.6" 2025-01-21
+           OpenJDK Runtime Environment (build 21.0.6+-13368085-b895.109)
+           OpenJDK 64-Bit Server VM (build 21.0.6+-13368085-b895.109, mixed mode)
+[   +1 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +127 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.6" 2025-01-21
+           OpenJDK Runtime Environment (build 21.0.6+-13368085-b895.109)
+           OpenJDK 64-Bit Server VM (build 21.0.6+-13368085-b895.109, mixed mode)
+[   +7 ms] Top-level Gradle build file not found, skipping migration of task "clean".
+[   +2 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[ +144 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[        ] openjdk 21.0.6 2025-01-21
+           OpenJDK Runtime Environment (build 21.0.6+-13368085-b895.109)
+           OpenJDK 64-Bit Server VM (build 21.0.6+-13368085-b895.109, mixed mode)
+[   +2 ms] Version of Java is different than impacted version, no migration attempted.
+[  +11 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[   +5 ms] Using gradle from C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\gradlew.bat.
+[  +17 ms] Running Gradle task 'assembleDebug'...
+[   +1 ms] executing: [C:\Users\Benjamin\Documents\Proyectos\plantasapp\android/] C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-x64 -Ptarget=C:\Users\Benjamin\Documents\Proyectos\plantasapp\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzIuNA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NmZiYTI0NDdlOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049OGNkMTllNTA5ZA==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My44LjE= -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug
+[ +270 ms] lib/main.dart:8:8: Error: Error when reading 'lib/package.path_provider/path_provider.dart': El sistema no puede encontrar la ruta especificada.
+[        ] import 'package.path_provider/path_provider.dart';
+[        ]        ^
+[ +138 ms] lib/main.dart:247:26: Error: The method 'getApplicationDocumentsDirectory' isn't defined for the class '_MyHomePageState'.
+[        ]  - '_MyHomePageState' is from 'package:plantasapp/main.dart' ('lib/main.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named 'getApplicationDocumentsDirectory'.
+[        ]     final appDir = await getApplicationDocumentsDirectory();
+[        ]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[        ] lib/main.dart:310:26: Error: The method 'getApplicationDocumentsDirectory' isn't defined for the class '_MyHomePageState'.
+[        ]  - '_MyHomePageState' is from 'package:plantasapp/main.dart' ('lib/main.dart').
+[        ] Try correcting the name to the name of an existing method, or defining a method named 'getApplicationDocumentsDirectory'.
+[        ]     final appDir = await getApplicationDocumentsDirectory();
+[        ]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[ +566 ms] Initialized native services in: C:\Users\Benjamin\.gradle\native
+[        ] Initialized jansi services in: C:\Users\Benjamin\.gradle\native
+[ +410 ms] The client will now receive all logging from the daemon (pid: 1040). The daemon log file: C:\Users\Benjamin\.gradle\daemon\8.12\daemon-1040.out.log
+[        ] Starting 13th build in daemon [uptime: 1 hrs 37 mins 3.343 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 8 GiB, non-heap usage: 4% of 4 GiB]
+[        ] Using 16 worker leases.
+[        ] Now considering [C:\Users\Benjamin\Documents\Proyectos\plantasapp\android, C:\Users\Benjamin\dev\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+[        ] Watching the file system is configured to be enabled if available
+[        ] File system watching is active
+[        ] Starting Build
+[  +97 ms] Now considering [C:\Users\Benjamin\dev\flutter\packages\flutter_tools\gradle, C:\Users\Benjamin\Documents\Proyectos\plantasapp\android] as hierarchies to watch
+[ +101 ms] > Configure project :gradle
+[        ] Evaluating project ':gradle' using build file 'C:\Users\Benjamin\dev\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[        ] Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+[        ] Resolved plugin [id: 'org.gradle.groovy']
+[        ] Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.1.2']
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+[        ] kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[        ] file or directory 'C:\Users\Benjamin\dev\flutter\packages\flutter_tools\gradle\src\main\java', not found
+[        ] Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+[        ] Resolved plugin [id: 'com.android.application', version: '8.7.3', apply: false]
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.1.0', apply: false]
+[        ] Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :gradle:compileKotlin (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:compileKotlin (Thread[#2631,Execution worker,5,main]) started.
+[  +96 ms] > Task :gradle:compileKotlin UP-TO-DATE
+[        ] Caching disabled for task ':gradle:compileKotlin' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:compileKotlin' as it is up-to-date.
+[        ] Resolve mutations for :gradle:compileJava (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:compileJava (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:compileJava NO-SOURCE
+[        ] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:pluginDescriptors (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:pluginDescriptors (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:pluginDescriptors UP-TO-DATE
+[        ] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[        ] Resolve mutations for :gradle:processResources (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:processResources (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:processResources UP-TO-DATE
+[        ] Caching disabled for task ':gradle:processResources' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:classes (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[#2631,Execution worker,5,main]) started.
+[        ] :gradle:jar (Thread[#2631,Execution worker,5,main]) started.
+[        ] > Task :gradle:jar UP-TO-DATE
+[        ] Caching disabled for task ':gradle:jar' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:jar' as it is up-to-date.
+[  +95 ms] Settings evaluated using settings file 'C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\settings.gradle.kts'.
+[        ] Projects loaded. Root project using build file 'C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\build.gradle.kts'.
+[        ] Included projects: [root project 'android', project ':app', project ':flutter_plugin_android_lifecycle', project ':image_picker_android', project ':path_provider_android']
+[ +100 ms] > Configure project :app
+[        ] Evaluating project ':app' using build file 'C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\app\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.application']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\Benjamin\AppData\Local\Android\Sdk
+[        ] > Configure project :
+[        ] Evaluating root project 'android' using build file 'C:\Users\Benjamin\Documents\Proyectos\plantasapp\android\build.gradle.kts'.
+[  +87 ms] > Configure project :flutter_plugin_android_lifecycle
+[        ] Evaluating project ':flutter_plugin_android_lifecycle' using build file 'C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.28\android\build.gradle'.
+[        ] Using default execution profile
+[ +100 ms] > Configure project :image_picker_android
+[        ] Evaluating project ':image_picker_android' using build file 'C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.12+23\android\build.gradle'.
+[        ] Using default execution profile
+[        ] > Configure project :path_provider_android
+[        ] Evaluating project ':path_provider_android' using build file 'C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.17\android\build.gradle'.
+[        ] Using default execution profile
+[        ] All projects evaluated.
+[        ] Task name matched 'assembleDebug'
+[        ] Selected primary task 'assembleDebug' from project :
+[ +198 ms] Tasks to be executed: [task ':app:DebugMinSdkCheck', task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:compileFlutterBuildDebug', task ':app:packJniLibsflutterBuildDebug', task ':flutter_plugin_android_lifecycle:preBuild', task ':flutter_plugin_android_lifecycle:preDebugBuild', task ':flutter_plugin_android_lifecycle:writeDebugAarMetadata', task ':image_picker_android:preBuild', task ':image_picker_android:preDebugBuild', task ':image_picker_android:writeDebugAarMetadata', task ':path_provider_android:preBuild', task ':path_provider_android:preDebugBuild', task ':path_provider_android:writeDebugAarMetadata', task ':app:checkDebugAarMetadata', task ':app:cleanMergeDebugAssets', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':flutter_plugin_android_lifecycle:mergeDebugShaders', task ':flutter_plugin_android_lifecycle:compileDebugShaders', task ':flutter_plugin_android_lifecycle:generateDebugAssets', task ':flutter_plugin_android_lifecycle:packageDebugAssets', task ':image_picker_android:mergeDebugShaders', task ':image_picker_android:compileDebugShaders', task ':image_picker_android:generateDebugAssets', task ':image_picker_android:packageDebugAssets', task ':path_provider_android:mergeDebugShaders', task ':path_provider_android:compileDebugShaders', task ':path_provider_android:generateDebugAssets', task ':path_provider_android:packageDebugAssets', task ':app:mergeDebugAssets', task ':app:copyFlutterAssetsDebug', task ':app:generateDebugResValues', task ':flutter_plugin_android_lifecycle:generateDebugResValues', task ':flutter_plugin_android_lifecycle:generateDebugResources', task ':flutter_plugin_android_lifecycle:packageDebugResources', task ':image_picker_android:generateDebugResValues', task ':image_picker_android:generateDebugResources', task ':image_picker_android:packageDebugResources', task ':path_provider_android:generateDebugResValues', task ':path_provider_android:generateDebugResources', task ':path_provider_android:packageDebugResources', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':flutter_plugin_android_lifecycle:extractDeepLinksDebug', task ':flutter_plugin_android_lifecycle:processDebugManifest', task ':image_picker_android:extractDeepLinksDebug', task ':image_picker_android:processDebugManifest', task ':path_provider_android:extractDeepLinksDebug', task ':path_provider_android:processDebugManifest', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':flutter_plugin_android_lifecycle:compileDebugLibraryResources', task ':flutter_plugin_android_lifecycle:parseDebugLocalResources', task ':flutter_plugin_android_lifecycle:generateDebugRFile', task ':image_picker_android:compileDebugLibraryResources', task ':image_picker_android:parseDebugLocalResources', task ':image_picker_android:generateDebugRFile', task ':path_provider_android:compileDebugLibraryResources', task ':path_provider_android:parseDebugLocalResources', task ':path_provider_android:generateDebugRFile', task ':app:processDebugResources', task ':flutter_plugin_android_lifecycle:javaPreCompileDebug', task ':flutter_plugin_android_lifecycle:compileDebugJavaWithJavac', task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarDebug', task ':image_picker_android:javaPreCompileDebug', task ':image_picker_android:compileDebugJavaWithJavac', task ':image_picker_android:bundleLibCompileToJarDebug', task ':path_provider_android:javaPreCompileDebug', task ':path_provider_android:compileDebugJavaWithJavac', task ':path_provider_android:bundleLibCompileToJarDebug', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:compressDebugAssets', task ':app:processDebugJavaRes', task ':flutter_plugin_android_lifecycle:processDebugJavaRes', task ':image_picker_android:processDebugJavaRes', task ':path_provider_android:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:desugarDebugFileDependencies', task ':app:mergeExtDexDebug', task ':image_picker_android:bundleLibRuntimeToJarDebug', task ':flutter_plugin_android_lifecycle:bundleLibRuntimeToJarDebug', task ':path_provider_android:bundleLibRuntimeToJarDebug', task ':app:mergeLibDexDebug', task ':app:dexBuilderDebug', task ':app:mergeProjectDexDebug', task ':app:preProfileBuild', task ':app:configureCMakeDebug[arm64-v8a]', task ':app:buildCMakeDebug[arm64-v8a]', task ':app:configureCMakeDebug[armeabi-v7a]', task ':app:buildCMakeDebug[armeabi-v7a]', task ':app:configureCMakeDebug[x86]', task ':app:buildCMakeDebug[x86]', task ':app:configureCMakeDebug[x86_64]', task ':app:buildCMakeDebug[x86_64]', task ':app:mergeDebugJniLibFolders', task ':flutter_plugin_android_lifecycle:mergeDebugJniLibFolders', task ':flutter_plugin_android_lifecycle:mergeDebugNativeLibs', task ':flutter_plugin_android_lifecycle:copyDebugJniLibsProjectOnly', task ':image_picker_android:mergeDebugJniLibFolders', task ':image_picker_android:mergeDebugNativeLibs', task ':image_picker_android:copyDebugJniLibsProjectOnly', task ':path_provider_android:mergeDebugJniLibFolders', task ':path_provider_android:mergeDebugNativeLibs', task ':path_provider_android:copyDebugJniLibsProjectOnly', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug', task ':flutter_plugin_android_lifecycle:stripDebugDebugSymbols', task ':flutter_plugin_android_lifecycle:copyDebugJniLibsProjectAndLocalJars', task ':flutter_plugin_android_lifecycle:extractDebugAnnotations', task ':flutter_plugin_android_lifecycle:extractDeepLinksForAarDebug', task ':flutter_plugin_android_lifecycle:mergeDebugGeneratedProguardFiles', task ':flutter_plugin_android_lifecycle:mergeDebugConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:prepareDebugArtProfile', task ':flutter_plugin_android_lifecycle:prepareLintJarForPublish', task ':flutter_plugin_android_lifecycle:mergeDebugJavaResource', task ':flutter_plugin_android_lifecycle:syncDebugLibJars', task ':flutter_plugin_android_lifecycle:bundleDebugAar', task ':flutter_plugin_android_lifecycle:assembleDebug', task ':image_picker_android:stripDebugDebugSymbols', task ':image_picker_android:copyDebugJniLibsProjectAndLocalJars', task ':image_picker_android:extractDebugAnnotations', task ':image_picker_android:extractDeepLinksForAarDebug', task ':image_picker_android:mergeDebugGeneratedProguardFiles', task ':image_picker_android:mergeDebugConsumerProguardFiles', task ':image_picker_android:prepareDebugArtProfile', task ':image_picker_android:prepareLintJarForPublish', task ':image_picker_android:mergeDebugJavaResource', task ':image_picker_android:syncDebugLibJars', task ':image_picker_android:bundleDebugAar', task ':image_picker_android:assembleDebug', task ':path_provider_android:stripDebugDebugSymbols', task ':path_provider_android:copyDebugJniLibsProjectAndLocalJars', task ':path_provider_android:extractDebugAnnotations', task ':path_provider_android:extractDeepLinksForAarDebug', task ':path_provider_android:mergeDebugGeneratedProguardFiles', task ':path_provider_android:mergeDebugConsumerProguardFiles', task ':path_provider_android:prepareDebugArtProfile', task ':path_provider_android:prepareLintJarForPublish', task ':path_provider_android:mergeDebugJavaResource', task ':path_provider_android:syncDebugLibJars', task ':path_provider_android:bundleDebugAar', task ':path_provider_android:assembleDebug']
+[        ] Tasks that were excluded: []
+[        ] work action Parameters of DexingWithClasspathTransform (Thread[#2633,Execution worker Thread 3,5,main]) started.
+[        ] Resolve mutations for :app:DebugMinSdkCheck (Thread[#2633,Execution worker Thread 3,5,main]) started.
+[        ] :app:DebugMinSdkCheck (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] > Task :app:DebugMinSdkCheck
+[        ] Caching disabled for task ':app:DebugMinSdkCheck' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:DebugMinSdkCheck' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[        ] Resolve mutations for :app:preBuild (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] :app:preBuild (Thread[#2637,Execution worker Thread 7,5,main]) started.
+[        ] > Task :app:preBuild UP-TO-DATE
+[        ] Skipping task ':app:preBuild' as it has no actions.
+[        ] Resolve mutations for :app:preDebugBuild (Thread[#2637,Execution worker Thread 7,5,main]) started.
+[        ] :app:preDebugBuild (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] > Task :app:preDebugBuild UP-TO-DATE
+[        ] Skipping task ':app:preDebugBuild' as it has no actions.
+[        ] Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] :app:mergeDebugNativeDebugMetadata (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+[        ] Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+[        ] Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#2639,Execution worker Thread 9,5,main]) started.
+[        ] :app:checkKotlinGradlePluginConfigurationErrors (Thread[#2645,Execution worker Thread 14,5,main]) started.
+[        ] > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :app:compileFlutterBuildDebug (Thread[#2645,Execution worker Thread 14,5,main]) started.
+[        ] :app:compileFlutterBuildDebug (Thread[#2645,Execution worker Thread 14,5,main]) started.
+[+1996 ms] > Task :app:compileFlutterBuildDebug
+[        ] Caching disabled for task ':app:compileFlutterBuildDebug' because:
+[        ]   Build cache is disabled
+[        ]   Caching has not been enabled for the task
+[        ] Task ':app:compileFlutterBuildDebug' is not up-to-date because:
+[        ]   Input property 'sourceFiles' file C:\Users\Benjamin\Documents\Proyectos\plantasapp\lib\main.dart has changed.
+[        ]   Input property 'sourceFiles' file C:\Users\Benjamin\Documents\Proyectos\plantasapp\pubspec.yaml has changed.
+[        ] Starting process 'command 'C:\Users\Benjamin\dev\flutter\bin\flutter.bat''. Working directory: C:\Users\Benjamin\Documents\Proyectos\plantasapp Command: C:\Users\Benjamin\dev\flutter\bin\flutter.bat --verbose assemble --no-version-check --depfile C:\Users\Benjamin\Documents\Proyectos\plantasapp\build\app\intermediates\flutter\debug/flutter_build.d --output C:\Users\Benjamin\Documents\Proyectos\plantasapp\build\app\intermediates\flutter\debug -dTargetFile=C:\Users\Benjamin\Documents\Proyectos\plantasapp\lib\main.dart -dTargetPlatform=android -dBuildMode=debug -dTrackWidgetCreation=true --DartDefines=RkxVVFRFUl9WRVJTSU9OPTMuMzIuNA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NmZiYTI0NDdlOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049OGNkMTllNTA5ZA==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My44LjE= -dFlavor= -dAndroidArchs=android-x64 -dMinSdkVersion=21 debug_android_application
+[        ] Successfully started process 'command 'C:\Users\Benjamin\dev\flutter\bin\flutter.bat''
+[        ] [ +199 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [   +3 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [  +99 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +40 ms] Initializing file store
+[        ] [  +11 ms] Done initializing file store
+[        ] [  +48 ms] Skipping target: gen_localizations
+[        ] [   +7 ms] Skipping target: gen_dart_plugin_registrant
+[        ] [  +39 ms] invalidated build due to missing files: C:\Users\Benjamin\Documents\Proyectos\plantasapp\lib\package.path_provider\path_provider.dart
+[   +1 ms] [ +331 ms] kernel_snapshot_program: Starting due to {InvalidatedReasonKind.inputMissing: The following inputs were missing: C:\Users\Benjamin\Documents\Proyectos\plantasapp\lib\package.path_provider\path_provider.dart, InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\http.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\client.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\exception.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\request.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\response.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\streamed_request.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\base_client.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\base_request.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\base_response.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\byte_stream.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\multipart_file.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\multipart_request.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\streamed_response.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\io_client.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\http_parser.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\utils.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\multipart_file_io.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\boundary_characters.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http-1.4.0\lib\src\io_streamed_response.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\authentication_challenge.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\case_insensitive_map.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\chunked_coding.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\http_date.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\media_type.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\string_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\scan.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\utils.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\chunked_coding\decoder.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\chunked_coding\encoder.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\exception.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\line_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\span_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\string_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\source_span.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\typed_data-1.4.0\lib\typed_data.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\http_parser-4.1.2\lib\src\chunked_coding\charcodes.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\charcode.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\utils.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\eager_span_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\string_scanner-1.4.1\lib\src\relative_span_scanner.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\file.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\location.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\location_mixin.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\span.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\span_exception.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\span_mixin.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\span_with_context.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\typed_data-1.4.0\lib\src\typed_queue.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\typed_data-1.4.0\lib\typed_buffers.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\term_glyph-1.2.2\lib\term_glyph.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\highlighter.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\utils.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\typed_data-1.4.0\lib\src\typed_buffer.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\term_glyph-1.2.2\lib\src\generated\ascii_glyph_set.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\term_glyph-1.2.2\lib\src\generated\glyph_set.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\term_glyph-1.2.2\lib\src\generated\unicode_glyph_set.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\term_glyph-1.2.2\lib\src\generated\top_level.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\charcode.dart,C:\Users\Benjamin\AppData\Local\Pub\Cache\hosted\pub.dev\source_span-1.10.1\lib\src\colors.dart}
+[        ] [  +11 ms] C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\Users\Benjamin\dev\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\Users\Benjamin\dev\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.32.4 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=6fba2447e9 -DFLUTTER_ENGINE_REVISION=8cd19e509d -DFLUTTER_DART_VERSION=3.8.1 -DFLUTTER_APP_FLAVOR= -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --no-link-platform --packages C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\package_config.json --output-dill C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\flutter_build\5efc46c643684d6504c568c8a4b3e4f8\app.dill --depfile C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\flutter_build\5efc46c643684d6504c568c8a4b3e4f8\kernel_snapshot_program.d --incremental --initialize-from-dill C:\Users\Benjamin\Documents\Proyectos\plantasapp\.dart_tool\flutter_build\5efc46c643684d6504c568c8a4b3e4f8\app.dill --source file:///C:/Users/Benjamin/Documents/Proyectos/plantasapp/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///C:/Users/Benjamin/Documents/Proyectos/plantasapp/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error package:plantasapp/main.dart
+[  +97 ms] [ +146 ms] Persisting file store
+[        ] [   +8 ms] Done persisting file store
+[        ] [   +6 ms] "flutter assemble" took 1,695ms.
+[        ] [        ] Running 1 shutdown hook
+[        ] [        ] Shutdown hooks complete
+[ +193 ms] [ +256 ms] exiting with code 1
+[ +100 ms] > Task :app:compileFlutterBuildDebug FAILED
+[        ] [Incubating] Problems report is available at: file:///C:/Users/Benjamin/Documents/Proyectos/plantasapp/build/reports/problems/problems-report.html
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 6 actionable tasks: 2 executed, 4 up-to-date
+[        ] Watched directory hierarchies: [C:\Users\Benjamin\dev\flutter\packages\flutter_tools\gradle, C:\Users\Benjamin\Documents\Proyectos\plantasapp\android]
+[  +61 ms] Running Gradle task 'assembleDebug'... (completed in 5.5s)
+[   +1 ms] "flutter run" took 8,842ms.
+[        ] Running 3 shutdown hooks
+[   +5 ms] Shutdown hooks complete
+[ +256 ms] exiting with code 1
